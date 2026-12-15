@@ -1,5 +1,6 @@
 /*
-#20 - Ascending Order
+
+20 - Ascending Order
 -------------------------
 
 Given three Integers a, b, and c, return true if they are in ascending order. For our purposes, two equal numbers will be considered to be in an ascending order.
