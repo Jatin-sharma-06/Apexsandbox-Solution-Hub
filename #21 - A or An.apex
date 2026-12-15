@@ -12,10 +12,12 @@ aOrAn('banana') = 'a banana'
 
 public String aOrAn(String word) {
     if(String.isBlank(word)) {
-        return word
+        return word;
     }
     String firstLetter = word.substring(0, 2).toLowerCase();
     if('aeiou'.contains(firstLetter)) {
         return 'an ' + word;
-    } else d
+    } else {
+        return 'a ' + word; 
+    }
 }
