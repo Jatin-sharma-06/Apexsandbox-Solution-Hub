@@ -6,3 +6,8 @@ Create a function that given a total bill, and an integer percentage value betwe
 
 For an example, computeTip(200.0, 50) evaluates to 100.0, because 50% of 200 is 100.
 */
+
+public Decimal computeTip(Decimal total, Integer percent) {
+    Decimal result = (total*percent)/100;
+    return result.setScale(2);
+}
